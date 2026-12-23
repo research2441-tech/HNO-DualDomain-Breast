@@ -1,0 +1,301 @@
+{
+  "inverse_eq5_eq6": {
+    "phase_deg": {
+      "mae": 2.975549536488275,
+      "rmse": 4.3517834027792075,
+      "max": 52.648748499991044,
+      "corr": 0.4071893922325233
+    },
+    "alpha_1e7": {
+      "mae": 0.2262258231639862,
+      "rmse": 0.24631385505199432,
+      "max": 1.1621997356414795,
+      "corr": -0.0012996613867343142
+    },
+    "temperature_C": {
+      "mae": 0.006975618191063404,
+      "rmse": 0.009980820119380951,
+      "max": 0.08930206298828125,
+      "corr": 0.9990148443409382
+    }
+  },
+  "hno_dual": {
+    "gamma": 0.5687963366508484,
+    "seconds_per_sample": 0.007977441151936849,
+    "parameters": 1376100,
+    "phase_deg": {
+      "mae": 1.1937004327774048,
+      "rmse": 1.981127142906189,
+      "max": 32.96822738647461,
+      "corr": 0.8851763850489839
+    },
+    "alpha_1e7": {
+      "mae": 0.050714556127786636,
+      "rmse": 0.06687214225530624,
+      "max": 0.5017865300178528,
+      "corr": 0.9597958351468762
+    },
+    "localization": {
+      "tp": 71,
+      "fp": 0,
+      "tn": 76,
+      "fn": 3,
+      "accuracy": 0.98,
+      "sensitivity": 0.9594594594594594,
+      "specificity": 1.0,
+      "precision": 1.0,
+      "f1": 0.9793103448275862,
+      "localization_accuracy": 0.9733333333333334,
+      "dice": 0.8633415743732269,
+      "error_mm": 1.596504873638751
+    },
+    "levels": [
+      {
+        "phase_mae": 1.2168183326721191,
+        "alpha_mae": 0.054957062005996704
+      },
+      {
+        "phase_mae": 1.1803462505340576,
+        "alpha_mae": 0.05357898399233818
+      },
+      {
+        "phase_mae": 1.1937004327774048,
+        "alpha_mae": 0.050714556127786636
+      }
+    ],
+    "tissue_mean_abs_phase": {
+      "adipose": {
+        "reference": 0.9563105702400208,
+        "reconstructed": 0.8759485483169556
+      },
+      "normal": {
+        "reference": 2.152244806289673,
+        "reconstructed": 1.7299742698669434
+      },
+      "fibroglandular": {
+        "reference": 2.6636834144592285,
+        "reconstructed": 1.581024169921875
+      },
+      "suspicious": {
+        "reference": 32.5172233581543,
+        "reconstructed": 27.30571174621582
+      }
+    },
+    "noise_sweep": {
+      "10": {
+        "phase_mae": 4.820254325866699,
+        "localization_accuracy": 0.8333333333333334
+      },
+      "15": {
+        "phase_mae": 2.6925766468048096,
+        "localization_accuracy": 0.8933333333333333
+      },
+      "20": {
+        "phase_mae": 1.6219096183776855,
+        "localization_accuracy": 0.94
+      },
+      "25": {
+        "phase_mae": 1.1937004327774048,
+        "localization_accuracy": 0.9733333333333334
+      },
+      "30": {
+        "phase_mae": 1.0660665035247803,
+        "localization_accuracy": 0.9733333333333334
+      },
+      "35": {
+        "phase_mae": 1.0314284563064575,
+        "localization_accuracy": 0.9733333333333334
+      },
+      "40": {
+        "phase_mae": 1.021945595741272,
+        "localization_accuracy": 0.9666666666666667
+      }
+    }
+  },
+  "hno_microwave": {
+    "gamma": 1.0,
+    "seconds_per_sample": 0.00900466283162435,
+    "parameters": 1376100,
+    "phase_deg": {
+      "mae": 1.1877130270004272,
+      "rmse": 1.971489429473877,
+      "max": 34.122840881347656,
+      "corr": 0.885888714802661
+    },
+    "alpha_1e7": {
+      "mae": 0.04169945791363716,
+      "rmse": 0.05659724771976471,
+      "max": 0.6098024845123291,
+      "corr": 0.9713731545723294
+    },
+    "localization": {
+      "tp": 67,
+      "fp": 0,
+      "tn": 76,
+      "fn": 7,
+      "accuracy": 0.9533333333333334,
+      "sensitivity": 0.9054054054054054,
+      "specificity": 1.0,
+      "precision": 1.0,
+      "f1": 0.950354609929078,
+      "localization_accuracy": 0.9533333333333334,
+      "dice": 0.5674085681574044,
+      "error_mm": 3.783187157237078
+    },
+    "levels": [
+      {
+        "phase_mae": 1.2442988157272339,
+        "alpha_mae": 0.044105902314186096
+      },
+      {
+        "phase_mae": 1.1785938739776611,
+        "alpha_mae": 0.04213671758770943
+      },
+      {
+        "phase_mae": 1.1877130270004272,
+        "alpha_mae": 0.04169945791363716
+      }
+    ],
+    "tissue_mean_abs_phase": {
+      "adipose": {
+        "reference": 0.9563105702400208,
+        "reconstructed": 0.8732835054397583
+      },
+      "normal": {
+        "reference": 2.152244806289673,
+        "reconstructed": 1.6859890222549438
+      },
+      "fibroglandular": {
+        "reference": 2.6636834144592285,
+        "reconstructed": 1.5499436855316162
+      },
+      "suspicious": {
+        "reference": 32.5172233581543,
+        "reconstructed": 27.46384620666504
+      }
+    },
+    "noise_sweep": {
+      "10": {
+        "phase_mae": 4.998838424682617,
+        "localization_accuracy": 0.22
+      },
+      "15": {
+        "phase_mae": 2.697848081588745,
+        "localization_accuracy": 0.4666666666666667
+      },
+      "20": {
+        "phase_mae": 1.6157881021499634,
+        "localization_accuracy": 0.82
+      },
+      "25": {
+        "phase_mae": 1.1877130270004272,
+        "localization_accuracy": 0.9533333333333334
+      },
+      "30": {
+        "phase_mae": 1.0647625923156738,
+        "localization_accuracy": 0.9466666666666667
+      },
+      "35": {
+        "phase_mae": 1.028409719467163,
+        "localization_accuracy": 0.9533333333333334
+      },
+      "40": {
+        "phase_mae": 1.0170245170593262,
+        "localization_accuracy": 0.9533333333333334
+      }
+    }
+  },
+  "hno_thermal": {
+    "gamma": 0.0,
+    "seconds_per_sample": 0.00886972745259603,
+    "parameters": 1376100,
+    "phase_deg": {
+      "mae": 1.1517165899276733,
+      "rmse": 1.9223464727401733,
+      "max": 33.61191177368164,
+      "corr": 0.8913669567341677
+    },
+    "alpha_1e7": {
+      "mae": 0.04859131574630737,
+      "rmse": 0.0642915740609169,
+      "max": 0.4818769097328186,
+      "corr": 0.9629062620754197
+    },
+    "localization": {
+      "tp": 70,
+      "fp": 0,
+      "tn": 76,
+      "fn": 4,
+      "accuracy": 0.9733333333333334,
+      "sensitivity": 0.9459459459459459,
+      "specificity": 1.0,
+      "precision": 1.0,
+      "f1": 0.9722222222222222,
+      "localization_accuracy": 0.9733333333333334,
+      "dice": 0.8711004593476862,
+      "error_mm": 0.7954575572689067
+    },
+    "levels": [
+      {
+        "phase_mae": 1.1950421333312988,
+        "alpha_mae": 0.05527752637863159
+      },
+      {
+        "phase_mae": 1.1483036279678345,
+        "alpha_mae": 0.052684154361486435
+      },
+      {
+        "phase_mae": 1.1517165899276733,
+        "alpha_mae": 0.04859131574630737
+      }
+    ],
+    "tissue_mean_abs_phase": {
+      "adipose": {
+        "reference": 0.9563105702400208,
+        "reconstructed": 0.8529313802719116
+      },
+      "normal": {
+        "reference": 2.152244806289673,
+        "reconstructed": 1.7536423206329346
+      },
+      "fibroglandular": {
+        "reference": 2.6636834144592285,
+        "reconstructed": 1.624685287475586
+      },
+      "suspicious": {
+        "reference": 32.5172233581543,
+        "reconstructed": 27.05282974243164
+      }
+    },
+    "noise_sweep": {
+      "10": {
+        "phase_mae": 4.63592529296875,
+        "localization_accuracy": 0.9733333333333334
+      },
+      "15": {
+        "phase_mae": 2.684809684753418,
+        "localization_accuracy": 0.9733333333333334
+      },
+      "20": {
+        "phase_mae": 1.5923360586166382,
+        "localization_accuracy": 0.9733333333333334
+      },
+      "25": {
+        "phase_mae": 1.1517165899276733,
+        "localization_accuracy": 0.9733333333333334
+      },
+      "30": {
+        "phase_mae": 1.0291664600372314,
+        "localization_accuracy": 0.9733333333333334
+      },
+      "35": {
+        "phase_mae": 0.9928800463676453,
+        "localization_accuracy": 0.9733333333333334
+      },
+      "40": {
+        "phase_mae": 0.9819180965423584,
+        "localization_accuracy": 0.9733333333333334
+      }
+    }
+  }
+}

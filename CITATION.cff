@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the article when using this code."
+title: "HNO-DualDomain-Breast"
+type: software
+license: MIT
+repository-code: "https://github.com/[USERNAME]/HNO-DualDomain-Breast"
+authors:
+  - family-names: Subramanian
+    given-names: M.
+  - family-names: Sathies Kumar
+    given-names: T.
